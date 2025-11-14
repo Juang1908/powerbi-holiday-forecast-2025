@@ -19,7 +19,8 @@ This Power BI project visualizes **holiday retail trends and forecasts** for 202
 - Canva (or Power BI visuals) for design layout
 
 ### Dashboard Preview
-![Dashboard Screenshot](./screenshots/dashboard_preview.png)
+<img width="2450" height="1323" alt="Holiday_Retail_Forecast_2025_JG" src="https://github.com/user-attachments/assets/55b88de1-b93d-47ed-80ae-894d8bbe2b3f" />
+
 
 ### How to Use
 1. Download the `.pbix` file.
@@ -29,4 +30,4 @@ This Power BI project visualizes **holiday retail trends and forecasts** for 202
 ### Author
 👤 **Juan Galvan**  
 IT Coordinator & Data Analyst | Power BI Enthusiast  
-📧 [Your Email or LinkedIn Profile](https://www.linkedin.com/in/juan-galvan)
+📧LinkedIn Profile (https://www.linkedin.com/in/juan-galvan)
